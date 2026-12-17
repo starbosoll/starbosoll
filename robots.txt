@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://starbosoll.github.io/sitemap.xml
